@@ -1,0 +1,204 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    transition: background-color 0.3s ease;
+}
+
+/* Navigation Buttons */
+.navigation-buttons {
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.navigation-buttons .btn {
+    padding: 12px 30px;
+    font-weight: bold;
+}
+
+/* Bootstrap Frame Styles */
+/* --- Styling Khusus Frame Sesuai Gambar --- */
+.frame {
+    border: 1px solid #ccc; /* Border untuk bingkai */
+    border-radius: 5px;
+    overflow: hidden; /* Penting untuk header */
+    background-color: #FFE5B4; /* Perkiraan warna Merah Muda Pucat/Salem */
+}
+
+.frame-header {
+    /* Perkiraan warna Oranye Gelap dari gambar */
+    background-color: #FF8C00; 
+    color: white;
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+/* --- Styling Khusus Scrolling Message (Frame 4) --- */
+.scrolling-message {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.scrolling-text {
+    display: inline-block;
+    padding-left: 100%; /* Mulai dari luar kanan */
+    animation: scroll-left 15s linear infinite;
+}
+
+@keyframes scroll-left {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(-100%, 0); /* Bergeser ke kiri */
+    }
+}
+
+/* --- Styling Khusus Blinking Reminders (Frame 5) --- */
+/* Pastikan Anda menggunakan Bootstrap 4/5 untuk class alert */
+.blinking {
+    animation: blinker 1s linear infinite;
+}
+
+@keyframes blinker {
+    50% {
+        opacity: 0;
+    }
+}
+
+.profile-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* Page 2 - Simple DOM Styles */
+h1 {
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+img {
+    width: 150px;
+    height: 150px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+#text1 {
+    margin: 20px 0;
+    line-height: 1.5;
+}
+
+form {
+    margin: 20px 0;
+}
+
+form input[type="button"] {
+    margin-right: 5px;
+}
+
+#basket {
+    margin-top: 20px;
+    padding: 10px;
+}
+
+#basketstat {
+    margin: 0 0 10px 0;
+}
+
+#basket img {
+    width: 100px;
+    height: 100px;
+}
+
+/* Popup Overlay - menutupi seluruh layar */
+.popup-overlay {
+    display: none; /* Tersembunyi secara default */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Background gelap transparan */
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Popup Content - kotak popup */
+.popup-content {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    min-width: 300px;
+}
+
+.popup-content h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.popup-content input {
+    width: 100%;
+    padding: 10px;
+    margin: 15px 0;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Tombol popup */
+.popup-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.popup-buttons button {
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#cancelBtn {
+    background-color: #ddd;
+    color: #333;
+}
+
+#cancelBtn:hover {
+    background-color: #ccc;
+}
+
+#okBtn {
+    background-color: #ff9966;
+    color: white;
+}
+
+#okBtn:hover {
+    background-color: #ff7744;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    img {
+        width: 100px;
+        height: 100px;
+    }
+    
+    #basket img {
+        width: 60px;
+        height: 60px;
+    }
+}
